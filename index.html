@@ -17,12 +17,14 @@
 <div class="sale-layout">
 <div class="panel">
 <div class="row"><input id="productSearch" placeholder="Cari nama / SKU / barcode..." autocomplete="off"><button id="scanHelp" class="secondary">Barcode</button></div>
+<div class="quick-actions"><button id="holdSale" class="secondary">Tahan Transaksi</button><button id="resumeSale" class="secondary">Lanjutkan Tertahan</button><span id="heldCount" class="muted">0 transaksi tertahan</span></div>
 <div id="productGrid" class="product-grid"></div>
 </div>
 <div class="panel cart-panel"><h2>Keranjang</h2><div id="cartItems" class="cart-items"><p class="muted">Belum ada produk.</p></div>
 <div class="totals"><div><span>Subtotal</span><b id="subtotal">Rp0</b></div><div><span>Diskon (Rp)</span><input id="discount" type="number" min="0" value="0"></div><div class="grand"><span>Total</span><b id="total">Rp0</b></div></div>
 <div class="pay-row"><select id="payment"><option>Tunai</option><option>Transfer</option><option>Kartu</option><option>QRIS</option></select><input id="cashReceived" type="number" min="0" placeholder="Uang diterima (Rp)"></div>
-<button id="checkout" class="primary full">Selesaikan Transaksi</button><button id="clearCart" class="secondary full">Kosongkan</button>
+<button id="checkout" class="primary full">Selesaikan Transaksi</button>
+<p class="muted checkout-hint">Barcode scanner USB/Bluetooth dapat digunakan seperti keyboard. Pindai kode lalu tekan Enter.</p><button id="clearCart" class="secondary full">Kosongkan</button>
 </div></div>
 </section>
 <section id="page-produk" class="page"><div class="heading"><div><h1>Produk & Stok</h1><p>Kelola katalog dan persediaan toko.</p></div><button id="addProduct" class="primary">+ Produk</button></div><div class="panel"><input id="inventorySearch" placeholder="Cari produk..."><div class="table-wrap"><table><thead><tr><th>Produk</th><th>SKU / Barcode</th><th>Harga</th><th>Stok</th><th>Aksi</th></tr></thead><tbody id="inventoryRows"></tbody></table></div></div></section>

@@ -35,3 +35,5 @@ Alternatif: deploy folder ini ke layanan static hosting yang mendukung HTTPS. Se
 
 ## Keamanan
 Jangan menyimpan kata sandi, data kartu, atau informasi sensitif pelanggan pada versi lokal ini. Buat backup data dan simpan di lokasi aman.
+
+\n## Pembaruan Tahap 2 (POS)\n- Pemindaian barcode keyboard-wedge: fokus pada kolom pencarian, pindai kode, lalu akhiri dengan Enter; produk dengan SKU/barcode cocok otomatis masuk keranjang.\n- Tahan transaksi dan lanjutkan kembali transaksi yang tersimpan di perangkat yang sama. Data transaksi tertahan ikut backup/restore.\n- Pembaruan ini tetap memakai localStorage; fitur tahan transaksi belum tersinkron antarperangkat.\n- Pembayaran non-tunai pada versi ini BELUM diverifikasi otomatis. Jangan anggap QRIS/transfer lunas hanya dari pilihan metode pembayaran. Integrasi payment gateway membutuhkan backend aman dan webhook terverifikasi.\n
