@@ -37,3 +37,13 @@ Alternatif: deploy folder ini ke layanan static hosting yang mendukung HTTPS. Se
 Jangan menyimpan kata sandi, data kartu, atau informasi sensitif pelanggan pada versi lokal ini. Buat backup data dan simpan di lokasi aman.
 
 \n## Pembaruan Tahap 2 (POS)\n- Pemindaian barcode keyboard-wedge: fokus pada kolom pencarian, pindai kode, lalu akhiri dengan Enter; produk dengan SKU/barcode cocok otomatis masuk keranjang.\n- Tahan transaksi dan lanjutkan kembali transaksi yang tersimpan di perangkat yang sama. Data transaksi tertahan ikut backup/restore.\n- Pembaruan ini tetap memakai localStorage; fitur tahan transaksi belum tersinkron antarperangkat.\n- Pembayaran non-tunai pada versi ini BELUM diverifikasi otomatis. Jangan anggap QRIS/transfer lunas hanya dari pilihan metode pembayaran. Integrasi payment gateway membutuhkan backend aman dan webhook terverifikasi.\n
+## Pembaruan Tahap 3 — Produk & Persediaan (lokal)
+- Data produk memiliki kategori, satuan, stok minimum, dan tanggal kedaluwarsa opsional.
+- Ringkasan inventaris: jumlah produk, stok menipis, stok habis, dan estimasi nilai persediaan berdasarkan harga modal.
+- Filter kategori dan pencarian nama/SKU/kategori.
+- Pencatatan stok masuk, stok keluar, dan stok opname (jumlah fisik aktual).
+- Riwayat pergerakan stok untuk stok awal, penyesuaian, penjualan, masuk, keluar, dan opname.
+- Backup/restore JSON menyertakan riwayat pergerakan stok.
+- Produk lama tetap dimigrasikan dengan kategori "Umum", satuan "pcs", dan stok minimum 5.
+
+**Batas penting:** fitur Tahap 3 ini masih menyimpan data di localStorage satu browser/perangkat. Ini bukan stok multi-cabang cloud. Jangan menganggap catatan stok dari beberapa perangkat otomatis bergabung. Untuk operasi multi-cabang dibutuhkan backend, database pusat, akun dan hak akses, serta audit server.

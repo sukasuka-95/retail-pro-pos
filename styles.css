@@ -2,3 +2,13 @@
 .quick-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
 .quick-actions button{padding:8px 11px;font-size:12px}
 .checkout-hint{margin-top:9px;line-height:1.45}
+
+/* Tahap 3: inventory */
+.inventory-tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,.45fr) auto;gap:9px;margin-bottom:12px}
+.inventory-stats{margin-top:12px}
+.table-sub{display:block;color:#91a2b8;font-size:11px;margin-top:3px}
+.stock-low{color:#f5c46b}.stock-zero{color:#ff8585}
+.movement-panel{margin-top:12px}
+#stockForm{display:grid;gap:12px}
+#stockForm label{display:grid;gap:7px;font-size:13px;color:#aebdd0}
+@media(max-width:760px){.inventory-tools{grid-template-columns:1fr}.inventory-stats{grid-template-columns:1fr 1fr}}
